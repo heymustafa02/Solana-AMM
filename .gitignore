@@ -1,0 +1,30 @@
+# Build artifacts
+target/
+dist/
+**/*.rs.bk
+.anchor/
+
+# Node.js dependencies
+node_modules/
+
+# Test generated files
+test-ledger/
+
+# IDE specific files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+debug.log
